@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Baixar APK](https://img.shields.io/badge/Download-APK%20Android-brightgreen?style=for-the-badge&logo=android)](https://github.com/SEU_USUARIO/NutriFeira-Fit/releases/latest)
+[![Baixar APK](https://img.shields.io/badge/Download-APK%20Android-brightgreen?style=for-the-badge&logo=android)](https://github.com/NunezALC/NutriFit/actions)
 
 </div>
 
