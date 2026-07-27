@@ -12,7 +12,7 @@
 
 ## 💡 Por Que o NutriFeira Foi Criado? (A História)
 
-Muitas pessoas tentam manter uma alimentação saudável, mas enfrentam dois grandes desafios no dia a dia:
+Sempre tentei manter uma alimentação saudável, mas enfrento dois grandes desafios no meu dia a dia:
 1. **Dificuldade em saber o que e quanto comprar na feira:** Comprar vegetais e frutas sem um planejamento claro resulta em alimentos estragando na geladeira e desperdício de dinheiro.
 2. **Desconexão entre a feira e a dieta:** Fazer compras sem considerar suas metas de calorias, proteínas e hidratação dificulta o alcance de objetivos de saúde e forma física.
 
