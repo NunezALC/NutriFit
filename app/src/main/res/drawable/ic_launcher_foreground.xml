@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Fresh Leaves Accent -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M54,22 C44,22 42,32 42,32 C52,32 54,22 54,22 Z" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M54,20 C64,20 66,30 66,30 C56,30 54,20 54,20 Z" />
+
+    <!-- Basket Handle -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M54,32 C43,32 37,38 37,48 h5 C42,42 46,37 54,37 C62,37 66,42 66,48 h5 C71,38 65,32 54,32 Z" />
+
+    <!-- Basket Rim -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M33,48 h42 a2,2 0 0,1 2,2 v2 a2,2 0 0,1 -2,2 h-42 a2,2 0 0,1 -2,-2 v-2 a2,2 0 0,1 2,-2 Z" />
+
+    <!-- Basket Body -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M35,57 L39,77 c0.4,2 2,3.5 4,3.5 h22 c2,0 3.6,-1.5 4,-3.5 L73,57 Z" />
+
+    <!-- Basket Weave Cutouts -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M40,61 h28 v2.5 h-28 Z M41,67 h26 v2.5 h-26 Z M42,73 h24 v2.5 h-24 Z" />
+</vector>

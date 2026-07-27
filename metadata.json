@@ -1,0 +1,6 @@
+{
+  "name": "NutriFeira Fit",
+  "description": "App de nutrição de 30 dias com receitas para air fryer, marmitas de trabalho, marinadas, lista de feira inteligente com valores por corredor e contador de água animado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
