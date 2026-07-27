@@ -42,11 +42,9 @@ O **NutriFeira Fit** nasceu para unir esses dois mundos! Ele calcula instantanea
 
 | 🏠 Tela Inicial | 🛒 Calculadora de Feira | 👤 Perfil & Metas |
 |:---:|:---:|:---:|
-| <img src="screenshots/home.jpg" width="220" alt="Tela Inicial" /> | <img src="screenshots/feira.jpg" width="220" alt="Feira" /> | <img src="screenshots/perfil.jpg" width="220" alt="Perfil" /> |
+ <img src="Screenshots/Nutrifit1.jpeg" width="220" alt="Tela Inicial" /> | <img src="Screenshots/Nutrifit8.jpeg" width="220" alt="Feira" /> | <img src="Screenshots/Nutrifit5.jpeg" width="220" alt="Perfil" /> 
 
 </div>
-
-> 💡 *Siga o passo a passo abaixo para colocar as imagens reais do seu celular no repositório.*
 
 ---
 
@@ -62,51 +60,3 @@ O aplicativo foi desenvolvido utilizando as melhores práticas do desenvolviment
 - **Gráficos & Animações:** Canvas do Jetpack Compose & Compose Vector Graphics
 
 ---
-
-## 📤 Como Postar o Código no GitHub?
-
-Você pode enviar todo o código deste projeto para o seu GitHub de duas maneiras simples:
-
-### Opção 1: Diretamente pela Interface do AI Studio (Mais Fácil)
-1. No menu superior direito do **Google AI Studio**, clique no ícone de exportação ou **GitHub**.
-2. Conecte sua conta do GitHub se ainda não estiver vinculada.
-3. Escolha o nome do repositório (ex: `NutriFeira-Fit`) e clique em **Export / Push**. O código será publicado automaticamente no seu perfil!
-
-### Opção 2: Pelo Terminal Git
-Se preferir baixar o arquivo `.zip` do projeto e enviar pelo terminal do seu computador:
-
-```bash
-# 1. Abra o terminal na pasta do projeto descompactado
-cd NutriFeira-Fit
-
-# 2. Inicialize o repositório Git
-git init
-
-# 3. Adicione todos os arquivos
-git add .
-
-# 4. Faça o primeiro commit
-git commit -m "feat: versão inicial do NutriFeira Fit"
-
-# 5. Crie um repositório no seu GitHub (github.com/new) e vincule o endereço:
-git remote add origin https://github.com/SEU_USUARIO/NutriFeira-Fit.git
-
-# 6. Altere o ramo para main e envie o código
-git branch -M main
-git push -u origin main
-```
-
----
-
-## 📦 Como Gerar o Arquivo APK para Instalar no Celular?
-
-1. No canto superior da tela do **AI Studio**, clique no menu de configurações/opções da aplicação.
-2. Selecione a opção **Export APK / Download APK**.
-3. O AI Studio compilará a versão final do aplicativo e baixará o arquivo `.apk` diretamente no seu computador.
-4. Envie o arquivo `.apk` para o seu celular (pelo WhatsApp, Google Drive, Telegram ou cabo USB) e toque nele para instalar!
-
----
-
-## 📄 Licença
-
-Este projeto é livre para uso pessoal e estudos. Sinta-se à vontade para contribuir, testar e aprimorar! 🥑🥗
